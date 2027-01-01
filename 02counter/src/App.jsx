@@ -3,6 +3,7 @@ import "./App.css";
 
 function App() {
   /*
+  Without useState
   let counter = 20;
   
   const addValue = () => {
